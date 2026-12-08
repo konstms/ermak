@@ -1,4 +1,4 @@
-const CORE_CACHE = 'ermak-' + '416dccdc9cbb';
+const CORE_CACHE = 'ermak-' + 'c821657d5753';
 const MEDIA_CACHE = 'ermak-media';
 const CORE = ["index.html", "legacy.html", "manifest.webmanifest", "media.json", "offline.js", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png", "img2/hero.webp"];
 const scope = self.registration.scope;
